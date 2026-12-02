@@ -12,6 +12,102 @@ center;">
     <h1>Práce s Gitem</h1>
     <h2>1. Základní nastavení</h2>
     <h2>2. Základní repozitáře a commity</h2>
+    ### `git init`
+
+Inicializuje repozitář: řekne Gitu, aby začal sledovat projekt. Vytvoří skrytou složku `.git`, do které Git ukládá informace o změnách a verzích. Nezáleží na tom, zda je složka prázdná, nebo už obsahuje soubory.
+
+Syntaxe:
+
+```bash
+git init
+```
+
+Příklad:
+
+```bash
+git init
+```
+
+Výstup:
+
+```
+Initialized empty Git repository in /home/example/repository/.git/
+```
+
+Upozornění: výchozí větev se může jmenovat `master`; lze ji změnit přes `git config --global init.defaultBranch <název>` nebo přejmenovat příkazem `git branch -m <název>`.
+
+### `ls -la`
+
+Není to příkaz Gitu, ale slouží k ověření, že vznikla skrytá složka `.git`. Vypíše i skryté soubory a složky.
+
+Syntaxe:
+
+```bash
+ls -la
+```
+
+Příklad:
+
+```bash
+ls -la
+```
+
+### `git add`
+
+Přidá změny do staging area, tedy připraví je k commitu. Díky staging area lze commitnout jen část změn (např. opravu chyby zvlášť od nové funkce).
+
+Syntaxe:
+
+```bash
+git add soubor
+git add .
+```
+
+Příklad:
+
+```bash
+git add index.html
+git add .
+```
+
+Upozornění: `git add .` přidá všechny změny v aktuálním adresáři včetně podsložek.
+
+### `git status`
+
+Zobrazí stav repozitáře: které soubory byly změněny nebo jsou nové (před `git add`) a které jsou připravené k commitu (po `git add`).
+
+Syntaxe:
+
+```bash
+git status
+```
+
+Příklad:
+
+```bash
+git status
+```
+
+### `git commit -m`
+
+Zapíše změny ze staging area do historie projektu s krátkou zprávou (commit message).
+
+Syntaxe:
+
+```bash
+git commit -m "zpráva"
+```
+
+Příklad:
+
+```bash
+git commit -m "Přidání nové funkce pro generování PDF"
+```
+
+Upozornění: commit message má jasně vystihovat změnu. Dobré příklady: "Oprava chybného zobrazení na mobilních zařízeních", "Optimized loading times". Špatné příklady: "Update", "asdf", "Bugfix", "Finální verze". Příliš rozsáhlý commit je lepší rozdělit na více menších.
+
+---
+
 </body>
 
 </html>
